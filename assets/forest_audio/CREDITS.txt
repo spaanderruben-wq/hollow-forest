@@ -1,0 +1,150 @@
+THE HOLLOW FOREST: CREDITS
+
+MUSIC
+- "Dark Tension Rising" by Mattia Cupelli
+  https://www.youtube.com/watch?v=-zvQoPyY2XE
+  https://gum.co/aMLVb
+- Music used from https://www.FesliyanStudios.com ("Torture Chamber")
+- "Chase Pulse", "Chase Pulse Faster", "Feral Chase", "Zombie Chase", "Impending Boom", "The Dread", "Ossuary 6 - Air"
+  Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+  Changed: cut to excerpts and looped
+- "Eviscerate (industrial, electronica, experimental)"
+  Soularflair (Free Music Archive), album "CC-BY FREE TO USE FOR ANYTHING"
+  https://freemusicarchive.org/music/Soularflair/cc-by-free-to-use-for-anything-1/eviscerate-industrial-electronica-experimental/
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+  Changed: excerpt, looped (folded to mono)
+
+SHAPES
+- Bull skull: shape from the scan "Cow Cranium" by Benjamin (bencva), UNLV Zooarchaeology Lab, sketchfab.com
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+  Changed: reshaped
+- Bodies: MakeHuman base data (CC0)
+
+SOUNDS
+CC0 (public domain dedication) and public domain recordings. No credit is needed for these; they are listed as thanks.
+Most were cut, levelled or layered.
+- "Footstep Leaves" by AardsReal | CC0 | https://freesound.org/people/AardsReal/sounds/842188/ | used for: footsteps, leaves
+- "Footstep Leaves 2" by AardsReal | CC0 | https://freesound.org/people/AardsReal/sounds/842187/ | used for: footsteps, leaves
+- "footsteps_leaves.wav" by 24srtx | CC0 | https://freesound.org/people/24srtx/sounds/62974/ | used for: footsteps, leaves
+- "Footsteps_Boots_Gritty_Ground_Stones_Leaves_Mono.wav" by Nox_Sound | CC0 | https://freesound.org/people/Nox_Sound/sounds/530384/ | used for: footsteps, leaves
+- "forest footsteps" by nathanmanaker | CC0 | https://freesound.org/people/nathanmanaker/sounds/486953/ | used for: footsteps, leaves
+- "foley, forest footsteps, crunch, dirt" by camdenavenue | CC0 | https://freesound.org/people/camdenavenue/sounds/869611/ | used for: footsteps, leaves
+- "Footsteps_Dirt_Single_05.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/487862/ | used for: footsteps, dirt
+- "Footsteps_Dirt_Single_06.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/487863/ | used for: footsteps, dirt
+- "Footsteps_Dirt_Single_07.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/487864/ | used for: footsteps, dirt
+- "Footsteps_Dirt_Single_04.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/487869/ | used for: footsteps, dirt
+- "Right Gravel Footstep 5" by Ali_6868 | CC0 | https://freesound.org/people/Ali_6868/sounds/384880/ | used for: footsteps, gravel
+- "Footsteps_Gravel_Single_01.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/488073/ | used for: footsteps, gravel
+- "Footsteps Gravel 3.wav" by HenKonen | CC0 | https://freesound.org/people/HenKonen/sounds/682131/ | used for: footsteps, gravel
+- "Hiking Boot Footsteps on Gravel" by Fission9 | CC0 | https://freesound.org/people/Fission9/sounds/521588/ | used for: footsteps, gravel
+- "footsteps - gravel pavement.wav" by soundmary | CC0 | https://freesound.org/people/soundmary/sounds/117627/ | used for: footsteps, gravel
+- "Footsteps_Mud_Single_03.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/488082/ | used for: footsteps, mud
+- "Footsteps_Mud_01.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/488068/ | used for: footsteps, mud
+- "Footsteps_Mud_02.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/488069/ | used for: footsteps, mud
+- "Footsteps_Mud_04.wav" by BenDrain | CC0 | https://freesound.org/people/BenDrain/sounds/487874/ | used for: footsteps, mud
+- "Footsteps_Mountain_Boots_Mud_Mono.wav" by Nox_Sound | CC0 | https://freesound.org/people/Nox_Sound/sounds/548384/ | used for: footsteps, mud
+- "Footsteps_05.wav" by RomanKolachnik | CC0 | https://freesound.org/people/RomanKolachnik/sounds/672205/ | used for: footsteps, puddle
+- "Splashing Footsteps Shallow Water" by ChristopherJngs | CC0 | https://freesound.org/people/ChristopherJngs/sounds/861369/ | used for: footsteps, puddle
+- "squishy footsteps to walking in a puddle.wav" by patchytherat | CC0 | https://freesound.org/people/patchytherat/sounds/531571/ | used for: footsteps, puddle
+- "Walking on wet asphalt" by SpinOpel | CC0 | https://freesound.org/people/SpinOpel/sounds/835102/ | used for: footsteps, wet tarmac
+- "footsteps on wet concrete, sneakers (wind).wav" by bushi3593 | CC0 | https://freesound.org/people/bushi3593/sounds/215990/ | used for: footsteps, wet tarmac
+- "Two people's footsteps walking on a wet cement sidewalk.mp3" by evsecrets | CC0 | https://freesound.org/people/evsecrets/sounds/334457/ | used for: footsteps, wet tarmac
+- "Footsteps over Wooden Bridge (WAV)" by OBXJohn | CC0 | https://freesound.org/people/OBXJohn/sounds/253090/ | used for: footsteps, wood bridge
+- "Walking footsteps wodden bridge.wav" by Rimmer | CC0 | https://freesound.org/people/Rimmer/sounds/648337/ | used for: footsteps, wood bridge
+- "Wooden Bridge Footsteps" by adamdavidsmith | CC0 | https://freesound.org/people/adamdavidsmith/sounds/877196/ | used for: footsteps, wood bridge
+- "Multiple Footsteps over Wooden Bridge (WAV)" by OBXJohn | CC0 | https://freesound.org/people/OBXJohn/sounds/253092/ | used for: footsteps, wood bridge
+- "twig snap classic.wav" by martian | CC0 | https://freesound.org/people/martian/sounds/251464/ | used for: twig snap
+- "Twig Snap" by alegemaate | CC0 | https://freesound.org/people/alegemaate/sounds/364699/ | used for: twig snap
+- "Twig Snap 05.wav" by Glitchedtones | CC0 | https://freesound.org/people/Glitchedtones/sounds/322416/ | used for: twig snap
+- "Twigs Snap Reverbed" by Dreadman247 | CC0 | https://freesound.org/people/Dreadman247/sounds/841854/ | used for: twig snap
+- "Breaking Twig" by georgesavic | CC0 | https://freesound.org/people/georgesavic/sounds/593462/ | used for: twig snap
+- "branch breaking forest twig snap crunch.wav" by kyles | CC0 | https://freesound.org/people/kyles/sounds/452570/ | used for: twig snap
+- "Small_Flashlight_Click_on_Fast.wav" by Rudmer_Rotteveel | CC0 | https://freesound.org/people/Rudmer_Rotteveel/sounds/502506/ | used for: flashlight
+- "Flashlight Switch Click" by Ralph0o7 | CC0 | https://freesound.org/people/Ralph0o7/sounds/690300/ | used for: flashlight
+- "flashlightClick" by quetum | CC0 | https://freesound.org/people/quetum/sounds/770346/ | used for: flashlight
+- "Flashlight Clicking On.wav" by baidonovan | CC0 | https://freesound.org/people/baidonovan/sounds/187335/ | used for: flashlight
+- "Foley_Object_Flashlight_Small_SingleButton_Mono.wav" by Nox_Sound | CC0 | https://freesound.org/people/Nox_Sound/sounds/557509/ | used for: flashlight
+- "medium_strength_winds_through_trees_summer_ambience.wav" by nickmaysoundmusic | CC0 | https://freesound.org/people/nickmaysoundmusic/sounds/523376/ | used for: breeze trees
+- "Forest At Night Ambience" by fribergmusic2024 | CC0 | https://freesound.org/people/fribergmusic2024/sounds/719558/ | used for: night forest
+- "sfx_amb_forest_winter_night.wav" by bajko | CC0 | https://freesound.org/people/bajko/sounds/378048/ | used for: night forest
+- "Owl Hoot" by Breviceps | CC0 | https://freesound.org/people/Breviceps/sounds/465697/ | used for: owl
+- "owl_hooting_000102_0145S3 002-070 000-002 037-044.wav" by Gerent | CC0 | https://freesound.org/people/Gerent/sounds/558397/ | used for: owl
+- "owl_hooting_000102_0145S3 002-070 000-002 007-015.wav" by Gerent | CC0 | https://freesound.org/people/Gerent/sounds/558398/ | used for: owl
+- "owl_hooting_000102_0145S3 002-070 000-002 068-074.wav" by Gerent | CC0 | https://freesound.org/people/Gerent/sounds/558396/ | used for: owl
+- "Fox scream in the forest" by nielstii | CC0 | https://freesound.org/people/nielstii/sounds/554308/ | used for: fox
+- "Fox Scream Mating Call" by drewtait | CC0 | https://freesound.org/people/drewtait/sounds/676376/ | used for: fox
+- "Crow Caw" by qubodup | CC0 | https://freesound.org/people/qubodup/sounds/813115/ | used for: crow
+- "Crow Caw" by Jofae | CC0 | https://freesound.org/people/Jofae/sounds/361470/ | used for: crow
+- "Unusual Crow Caw Call 2" by qubodup | CC0 | https://freesound.org/people/qubodup/sounds/855096/ | used for: crow
+- "Caw.ogg" by egomassive | CC0 | https://freesound.org/people/egomassive/sounds/536732/ | used for: crow
+- "Raven 2.mp3" by Bidone | CC0 | https://freesound.org/people/Bidone/sounds/67356/ | used for: raven
+- "Raven call.wav" by deleted_user_958643 | CC0 | https://freesound.org/people/deleted_user_958643/sounds/328846/ | used for: raven
+- "CrowOrRaven1.wav" by iwanPlays | CC0 | https://freesound.org/people/iwanPlays/sounds/512781/ | used for: raven
+- "Deer_Bark_5_s" by ferventtorpor | CC0 | https://freesound.org/people/ferventtorpor/sounds/696776/ | used for: deer bark
+- "Deer barking.m4a" by Spamanator | CC0 | https://freesound.org/people/Spamanator/sounds/569926/ | used for: deer bark
+- "Distant Dog Bark" by qubodup | CC0 | https://freesound.org/people/qubodup/sounds/813116/ | used for: dog distant
+- "Dogs Barking in Distance_Rural.wav" by rvandemark | CC0 | https://freesound.org/people/rvandemark/sounds/581478/ | used for: dog distant
+- "01-footstep_0" by gboxmikefozzy | CC0 | https://opengameart.org/content/footsteps-0 | used for: footsteps, concrete (subway)
+- "leaves01" by TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 | https://opengameart.org/node/5701 | used for: footsteps, leaves, footsteps, mud, footsteps, gravel, footsteps, wood bridge
+- "Retro Monster Roar" by greg300 | CC0 | https://opengameart.org/content/retro-monster-roar | used for: dry rattle roar
+- "16 Monster Growls" by StarNinjas | CC0 | https://opengameart.org/content/16-monster-growls (zip member: monster.6.ogg) | used for: thin snarl c
+- "80 CC0 creature SFX" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx (zip member: monster_01.ogg) | used for: hiss snarl
+- "Enemy sounds" by AbNormalHumanBeing | CC0 | https://opengameart.org/content/enemy-sounds | used for: enemy shriek
+- "80 CC0 creature SFX (bug_01..bug_13 clips, mixed into one run)" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx | used for: skitter swarm
+- "80 CC0 creture SFX #2" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: bug_13.ogg) | used for: skitter single
+- "Bones rattle (10 clicks, mixed into one run)" by congusbongus | CC0 | https://opengameart.org/content/bones-rattle | used for: bone rattle
+- "Hunter-class Lifeform" by vitalezzz | CC0 | https://opengameart.org/content/hunter-class-lifeform | used for: hunter-class lifeform
+- "Rain + Long Thunder" by WuxiaScrub | CC0 | https://opengameart.org/content/rain-long-thunder | used for: thunder roll a
+- "rain and thunders" by kindland | CC0 | https://opengameart.org/content/rain-and-thunders | used for: thunder roll b, thunder roll c
+- "Rumbling Sound Effects" by bretbernhoft | CC0 | https://opengameart.org/content/rumbling-sound-effects | used for: thunder rumble
+- "100 CC0 SFX #2" by rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx-2 (zip member: sfx100v2_thunder_01.ogg) | used for: thunder crack
+- "Wind" by IgnasD | CC0 | https://opengameart.org/content/wind | used for: pine wind a
+- "wind1" by Luke.RUSTLTD | CC0 | https://opengameart.org/content/wind1 | used for: pine wind b
+- "Tree Creaking" by AntumDeluge | CC0 | https://opengameart.org/content/tree-creaking | used for: trunk creak, trunk groan
+- "tree chop fall thud" by kheetor | CC0 | https://opengameart.org/content/tree-chop-fall-thud | used for: branch crack and fall
+- "35 wooden cracks/hits/destructions" by Independent.nu (Submitted by qubodup) | CC0 | https://opengameart.org/content/35-wooden-crackshitsdestructions | used for: twig snap a, twig snap b
+- "20 Rustles of dry leaves" by qubodup | CC0 | https://opengameart.org/content/20-rustles-dry-leaves | used for: fern brush
+- "Breathing" by Neostead | CC0 | https://opengameart.org/content/breathing | used for: laboured breath a
+- "Breathing Tired" by mikeask | CC0 | https://opengameart.org/content/breathing-tired | used for: tired breath
+- "Thunderstorm after hot summer day 17 minutes 02 of 04" by stephan (via pdsounds.org) | Public domain | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg | used for: thunder roll d, thunder roll e, thunder close
+- "High pitch scream sounds(2)" by pauliuw | CC0 | https://opengameart.org/content/high-pitch-scream-sounds2 | used for: thin scream
+- "Evil Screech 1" by Nocturnal_Vanguard | CC0 | https://opengameart.org/content/evil-screech-1 | used for: evil screech
+- "Evil Cackle Laugh 1" by Nocturnal_Vanguard | CC0 | https://opengameart.org/content/evil-cackle-laugh-1 | used for: evil cackle
+- "16 Monster Growls" by StarNinjas | CC0 | https://opengameart.org/content/16-monster-growls (zip member: monster.9.ogg) | used for: thin snarl b
+- "16 Monster Growls" by StarNinjas | CC0 | https://opengameart.org/content/16-monster-growls (zip member: monster.7.ogg) | used for: thin snarl d
+- "Alien Sounds" by EZduzziteh | CC0 | https://opengameart.org/content/alien-sounds-0 | used for: alien hiss
+- "Monster snarls" by Darsycho | CC0 | https://opengameart.org/content/monster-snarls | used for: raspy snarl, rough snarl
+- "Silent beast growls(4)" by pauliuw | CC0 | https://opengameart.org/content/silent-beast-growls4 | used for: deep beast growl
+- "80 CC0 creature SFX" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx (zip member: monster_04.ogg) | used for: very deep growl
+- "horror breathing" by primbal | CC0 | https://opengameart.org/content/horror-breathing | used for: rumble breath
+- "Ghost Monster Voice Moaning & Growling" by qubodup | CC0 | https://opengameart.org/content/ghost-monster-voice-moaning-growling (zip member: qubodup-GhostMoan03.mp3) | used for: ghost moan b
+- "Ghostmonster sounds" by iletzy | CC0 | https://opengameart.org/content/ghostmonster-sounds | used for: ghost mutter
+- "Muffled Distant Explosion" by NenadSimic | CC0 | https://opengameart.org/content/muffled-distant-explosion | used for: distant boom
+- "Ambient horror" by techiew | CC0 | https://opengameart.org/content/ambient-horror | used for: ambient horror drone
+- "Ghost breath" by qubodup | CC0 | https://opengameart.org/content/ghost-breath | used for: ghost breath
+- "80 CC0 creture SFX #2" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: slime_01.ogg) | used for: wet squelch
+- "80 CC0 creture SFX #2" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: stomp_01.ogg) | used for: heavy stomp
+- "NHFEA: Sound" by Roars Games | CC0 | https://opengameart.org/content/nhfea-sound (zip member: as_r_quake.wav) | used for: low quake hit
+- "80 CC0 creature SFX" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx (zip member: eat_03.ogg) | used for: bite b
+- "80 CC0 creture SFX #2" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_01.ogg) | used for: snap attack
+- "80 CC0 creture SFX #2" by rubberduck | CC0 | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_02.ogg) | used for: hiss attack
+- "Deep Bone Crack/Break SFX" by Zane Little Music | CC0 | https://opengameart.org/content/deep-bone-crackbreak-sfx (zip member: Deep Break 6.wav) | used for: deep bone break b
+- "Ancient caverns (horror ambient loop)" by congusbongus | CC0 | https://opengameart.org/content/ancient-caverns-horror-ambient-loop | used for: ancient caverns
+- "Horror scream1" by Vinrax | CC0 | https://opengameart.org/content/horror-scream1 | used for: horror scream long
+- "Fog signal Bremerhaven" by Tvabutzku1234 (Wikimedia Commons user) | CC0 | https://commons.wikimedia.org/wiki/File:Fog_signal_Bremerhaven.ogg | used for: fog horn a
+- "Trombone-fluttertounging" by Jaser 12345 | Public domain | https://commons.wikimedia.org/wiki/File:Trombone-fluttertounging.ogg | used for: brass flutter
+- "Foghorn Kinda Gross" by Musheran | CC0 | https://opengameart.org/content/foghorn-kinda-gross | used for: gross foghorn
+- "Monster screams.wav" by gpag1 | CC0 | https://freesound.org/people/gpag1/sounds/391552/ | used for: 3 demon torn roar scream
+- "HorrifyingScreams.wav" by HugoLuman | CC0 | https://freesound.org/people/HugoLuman/sounds/178058/ | used for: 6 banshee harmonic scream
+- "Rain on leaves" by SamsterBirdies | CC0 | https://freesound.org/people/SamsterBirdies/sounds/584272/ | used for: the rain on the start screen and at the start of the game (looped, made quieter)
+- "Crying newborn baby.ogg" by the_yura (freesound 211528) | CC0 | https://commons.wikimedia.org/wiki/File:Crying_newborn_baby.ogg | used for: the crying hag (all her hag_ sounds are made from it by calculation, with synthesis)
+- "Zsd_Long Wet Car Bys_Schuylkill County_FSP4824.wav" by ericstrausser | CC0 | https://freesound.org/people/ericstrausser/sounds/114175/ | used for: the car's tyres
+- "Car Crash" by squareal | CC0 | https://freesound.org/people/squareal/sounds/237375/ | used for: the crash (slowed and lowered)
+- Tree and stomp sounds of the big monster: from the twig, leaf, dirt and mud recordings above, the horror packs and synthesis
+
+Horror sound packs (files h_*, n*, p* and parts of the big monster): supplied by the maker of this game.
+"G_heart" and "J_swarm": made for this game from those packs.

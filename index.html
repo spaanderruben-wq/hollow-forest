@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>The Hollow Forest</title>
+<meta name="apple-mobile-web-app-title" content="Hollow Forest">
+<meta name="description" content="A first-person horror game in a foggy pine forest at night, for a phone held sideways or a computer.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<style>
+html,body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#c{position:fixed;inset:0;width:100%;height:100%;height:var(--vh,100dvh);display:block}
+#hud{position:fixed;left:8px;top:6px;color:#9ab;font:11px/1.3 monospace;text-shadow:0 0 3px #000;pointer-events:none;white-space:pre;display:none}
+#err{position:fixed;left:8px;bottom:8px;color:#f88;font:12px monospace;white-space:pre-wrap;z-index:70;display:none}
+body.dev #hud,body.dev #err{display:block}
+#start{position:fixed;inset:0;width:100%;height:100%;height:var(--vh,100dvh);border:0;z-index:50;background:#000}
+#last{position:fixed;inset:0;z-index:51;background:#000 center/cover no-repeat;opacity:0;pointer-events:none}
+#last i{position:absolute;left:50%;bottom:9%;width:150px;height:2px;margin-left:-75px;background:rgba(200,214,232,.16);opacity:0;transition:opacity .6s}
+#last i b{display:block;height:2px;width:0;background:rgba(200,214,232,.7);transition:width .4s}
+.serif{font-family:Palatino,"Palatino Linotype",Georgia,serif;color:#c9d3e0}
+#skip{position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;min-width:64px;min-height:44px;padding:0 14px;border:0;background:none;font-size:16px;letter-spacing:.06em;text-shadow:0 0 6px #000,0 0 2px #000;opacity:0;pointer-events:none;transition:opacity .8s;cursor:pointer}
+#skip.on{opacity:.65;pointer-events:auto}#skip:hover,#skip:focus-visible{opacity:1}
+#hint{position:fixed;left:0;right:0;bottom:13%;text-align:center;z-index:55;font-size:17px;line-height:1.6;text-shadow:0 0 8px #000,0 0 3px #000;opacity:0;transition:opacity 1.5s;pointer-events:none;padding:0 20px}
+#card{position:fixed;inset:0;z-index:40;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;transition:opacity 1.2s;pointer-events:none;padding:0 24px}
+#card b{font-weight:400;font-size:clamp(24px,4.2vw,46px)}#card span{margin-top:14px;font-size:15px;font-style:italic;opacity:.6}
+#pause{position:fixed;inset:0;z-index:45;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.55);font-size:24px;cursor:pointer;text-align:center;line-height:1.7}
+#pause small{font-size:15px;opacity:.7}
+#s{position:fixed;inset:0;overflow:hidden;background:#060b14;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#w{position:absolute;transform-origin:50% 50%;will-change:transform}
+#w>*{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:fill}
+#sc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#b{position:absolute;left:50%;transform:translate(-50%,-50%);margin:0;padding:0;border:0;min-height:48px;cursor:pointer;color:#dfe6f0;background:rgba(8,14,24,.45);transition:opacity .28s,background .15s}
+#b::before,#b::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(200,214,232,.62) 30%,rgba(200,214,232,.62) 70%,transparent)}
+#b::before{top:0}#b::after{bottom:0}
+#b img{display:block;width:84%;margin:0 auto;position:relative;left:1.2%;opacity:.9;transition:opacity .15s;pointer-events:none}
+#b:hover,#b:focus-visible{background:rgba(40,58,84,.6)}#b:hover img,#b:focus-visible img{opacity:1}
+#b:focus{outline:none}#b:focus-visible::before,#b:focus-visible::after{height:2px}
+#b:active{background:rgba(68,92,124,.7)}
+.go #b{opacity:0;pointer-events:none}
+#q{position:absolute;right:calc(14px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));min-width:104px;min-height:44px;margin:0;padding:0 14px;border:0;background:none;cursor:pointer;color:#c9d3e0;font:16px Palatino,"Palatino Linotype",Georgia,serif;letter-spacing:.06em;text-shadow:0 0 6px #000,0 0 2px #000;opacity:.65;transition:opacity .28s;-webkit-appearance:none;appearance:none}
+#q:hover,#q:focus-visible,#q.on{opacity:1}#q:focus{outline:none}#q:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.go #q{opacity:0;pointer-events:none}
+#e{position:absolute;left:0;right:0;bottom:calc(5% + env(safe-area-inset-bottom));text-align:center;font:italic 15px Palatino,"Palatino Linotype",Georgia,serif;letter-spacing:.06em;color:#c3cedd;opacity:0;transition:opacity 1.2s;pointer-events:none}
+.end #e{opacity:.75}
+#k{position:absolute;inset:0;background:#060b14;pointer-events:none;transition:opacity 1.6s}
+.in #k{opacity:0}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#cb{position:absolute;left:calc(14px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));min-width:80px;min-height:44px;margin:0;padding:0 14px;border:0;background:none;cursor:pointer;color:#c9d3e0;font:16px Palatino,"Palatino Linotype",Georgia,serif;letter-spacing:.06em;text-align:left;text-shadow:0 0 6px #000,0 0 2px #000;opacity:.65;transition:opacity .28s;-webkit-appearance:none;appearance:none}
+#cb:hover,#cb:focus-visible{opacity:1}#cb:focus{outline:none}#cb:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.go #cb{opacity:0;pointer-events:none}
+#cp{position:fixed;inset:0;z-index:5;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;background:rgba(4,8,15,.93);color:#c9d3e0;font:16px/1.55 Palatino,"Palatino Linotype",Georgia,serif;padding:24px calc(20px + env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left))}
+#cp.on{display:block}#cp>div{max-width:640px;margin:0 auto}
+#cp h2{font-weight:400;font-size:26px;margin:0 0 14px}#cp p{margin:0 0 14px;overflow-wrap:anywhere}#cp a{color:#9fc0ea}
+#cx{min-width:96px;min-height:44px;margin:6px 0 0;border:1px solid rgba(200,214,232,.35);background:none;color:#dfe6f0;font:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"></div><div id="err"></div>
+<div id="hint" class="serif"></div>
+<div id="card" class="serif"><b></b><span></span></div>
+<div id="pause" class="serif"><div>Paused<br><small></small></div></div>
+<div id="start">
+<div id="s">
+  <div id="w"><video id="v" src="intro/film.mp4" preload="auto" playsinline webkit-playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"></video><img id="l" src="start/landing.jpg" alt="" style="opacity:0"><img id="m" src="start/menu.jpg" alt=""></div>
+  <canvas id="sc" aria-hidden="true"></canvas>
+  <h1>The Hollow Forest</h1>
+  <button id="b" type="button" aria-label="Start"><img src="start/start.png" alt=""></button>
+  <button id="q" type="button">Test sound</button>
+  <button id="cb" type="button">Credits</button>
+  <div id="cp" role="dialog" aria-label="Credits" aria-hidden="true"><div>
+    <h2>Credits</h2>
+    <p>&ldquo;Dark Tension Rising&rdquo; by Mattia Cupelli<br><a href="https://www.youtube.com/watch?v=-zvQoPyY2XE" target="_blank" rel="noopener noreferrer">youtube.com/watch?v=-zvQoPyY2XE</a><br><a href="https://gum.co/aMLVb" target="_blank" rel="noopener noreferrer">gum.co/aMLVb</a></p>
+    <p>Music used from <a href="https://www.FesliyanStudios.com" target="_blank" rel="noopener noreferrer">https://www.FesliyanStudios.com</a></p>
+    <p>&ldquo;Chase Pulse&rdquo;, &ldquo;Chase Pulse Faster&rdquo;, &ldquo;Feral Chase&rdquo;, &ldquo;Zombie Chase&rdquo;, &ldquo;Impending Boom&rdquo;, &ldquo;The Dread&rdquo;, &ldquo;Ossuary 6 - Air&rdquo; by Kevin MacLeod (<a href="https://incompetech.com" target="_blank" rel="noopener noreferrer">incompetech.com</a>), licensed under Creative Commons: By Attribution 4.0, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">creativecommons.org/licenses/by/4.0</a> (changed: cut to excerpts and looped)</p>
+    <p>&ldquo;Eviscerate (industrial, electronica, experimental)&rdquo; by Soularflair (<a href="https://freemusicarchive.org/music/Soularflair/cc-by-free-to-use-for-anything-1/eviscerate-industrial-electronica-experimental/" target="_blank" rel="noopener noreferrer">Free Music Archive</a>), Creative Commons: By Attribution 4.0 (changed: excerpt, looped)</p>
+    <p>Bull skull: shape from the scan &ldquo;Cow Cranium&rdquo; by Benjamin (bencva), UNLV Zooarchaeology Lab, sketchfab.com, Creative Commons: By Attribution 4.0 (changed: reshaped)</p>
+    <p>Other sounds: contributors of Freesound, OpenGameArt and Wikimedia Commons (CC0 / public domain), and horror sound packs supplied by the maker of this game. <a href="assets/forest_audio/CREDITS.txt" target="_blank" rel="noopener noreferrer">Full list</a></p>
+    <button id="cx" type="button">Close</button>
+  </div></div>
+  <div id="e">tap to go back up</div>
+  <div id="k"></div>
+</div>
+<audio id="r" src="start/rain_menu.wav" loop preload="auto"></audio>
+</div>
+<div id="last" style="background-image:url(intro/last.jpg)"><i><b></b></i></div>
+<button id="skip" class="serif" type="button">Skip</button>
+<script src="src/credits.js"></script>
+<script src="src/start_screen.js"></script>
+<script src="src/game_flow.js"></script>
+</body>
+</html>
