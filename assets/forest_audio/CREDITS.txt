@@ -17,6 +17,15 @@ MUSIC
   https://creativecommons.org/licenses/by/4.0/
   Changed: excerpt, looped (folded to mono)
 
+VOICES IN THE TREE (d_moans.mp3)
+- "Man Crying" (Freesound: "Man Crying and Whimmering.flac") by Iwan "qubodup" Gabovitch
+  https://commons.wikimedia.org/wiki/File:Man_Crying_.ogg
+- "Male crying and weeping" by jacobmathiassen
+  https://commons.wikimedia.org/wiki/File:Male_crying_and_weeping.ogg
+  Both licensed under Creative Commons: By Attribution 3.0
+  https://creativecommons.org/licenses/by/3.0/
+  Changed: stretched, pitched down, filtered, cut, partly roughened, mixed to one channel
+
 SHAPES
 - Bull skull: shape from the scan "Cow Cranium" by Benjamin (bencva), UNLV Zooarchaeology Lab, sketchfab.com
   Licensed under Creative Commons: By Attribution 4.0
@@ -143,6 +152,8 @@ Most were cut, levelled or layered.
 - "Rain on leaves" by SamsterBirdies | CC0 | https://freesound.org/people/SamsterBirdies/sounds/584272/ | used for: the rain on the start screen and at the start of the game (looped, made quieter)
 - "Crying newborn baby.ogg" by the_yura (freesound 211528) | CC0 | https://commons.wikimedia.org/wiki/File:Crying_newborn_baby.ogg | used for: the crying hag (all her hag_ sounds are made from it by calculation, with synthesis)
 - "Zsd_Long Wet Car Bys_Schuylkill County_FSP4824.wav" by ericstrausser | CC0 | https://freesound.org/people/ericstrausser/sounds/114175/ | used for: the car's tyres
+- "Cry of woman" by AlucardsBride | CC0 | https://commons.wikimedia.org/wiki/File:Cry_of_woman.ogg | used for: the women in the tree
+- "Undead moans" by AntumDeluge | CC0 | https://opengameart.org/content/undead-moans | used for: the men in the tree
 - "Car Crash" by squareal | CC0 | https://freesound.org/people/squareal/sounds/237375/ | used for: the crash (slowed and lowered)
 - Tree and stomp sounds of the big monster: from the twig, leaf, dirt and mud recordings above, the horror packs and synthesis
 
